@@ -2,13 +2,13 @@
 // who: "them" = bubble abu (penanya), "me" = bubble biru (kamu)
 export const chat = [
   { who: "them", t: ["Halo! Kamu siapa?", "Hi! Who are you?"] },
-  {
-    who: "me",
-    t: [
-      "Saya Robi, mahasiswa D4 Teknik Informatika UNAIR yang senang belajar dan berkolaborasi. Berpengalaman di berbagai kepanitiaan, organisasi, serta kegiatan sosial, dan dikenal adaptif, kreatif, serta tetap tenang di bawah tekanan.",
-      "I'm Robi, a D4 Informatics Engineering student at UNAIR who loves learning and collaborating. Experienced across committees, student organizations, and social initiatives, known for being adaptable, creative, and steady under pressure.",
-    ],
-  },
+ {
+  who: "me",
+  t: [
+    "Saya Robi, mahasiswa D4 Teknik Informatika UNAIR yang senang belajar dan berkolaborasi. Aktif di organisasi, kepanitiaan, dan kegiatan sosial, saya terbiasa beradaptasi dan tetap tenang di bawah tekanan.",
+    "I'm Robi, a D4 Informatics Engineering student at UNAIR who loves learning and collaborating. Active in student organizations, committees, and social initiatives, I adapt quickly and stay calm under pressure.",
+  ],
+},
   { who: "them", t: ["Apa yang kamu sukai?", "What do you enjoy?"] },
   {
     who: "me",
